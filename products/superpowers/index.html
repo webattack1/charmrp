@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Супер Силы</title>
+    <link rel="icon" type="image/png" href="../../img/favicon.ico"/>
+    <link rel="stylesheet" href="../../css/global.css?v2"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const tg = window.Telegram && window.Telegram.WebApp
+        if (tg && tg.BackButton) {
+          tg.BackButton.onClick(() => {
+            window.location.href = '../../index.html'
+          })
+          tg.BackButton.show()
+        }
+
+        const params = new URLSearchParams(window.location.search)
+        const targetProduct = params.get('product')
+        if (targetProduct) {
+          const el = document.getElementById(`product-${targetProduct}`)
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+        }
+      })
+    </script>
+  </head>
+  <body class="bg-gray-100 flex flex-col min-h-screen p-4 font-gilroy max-w-md mx-auto">
+    <div class="flex justify-between items-center mb-4">
+      <h1 class="text-3xl italic font-extrabold text-gray-800 text-left">Супер Силы</h1>
+    </div>
+    <div class="space-y-3">
+      <a id="product-superpowers_touch" href="./superpowers_touch.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Смертельное касание</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">3 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-superpowers_aim" href="./superpowers_aim.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Меткий стрелок</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">3 500 ₽</span>
+        </div>
+      </a>
+      <a id="product-taser" href="./taser.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Игнорирование стана от Taser</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">4 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-superpowers_ammo" href="./superpowers_ammo.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Бесконечные патроны</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">5 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-superpowers_karma" href="./superpowers_karma.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Мгновенная карма</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">3 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-superpowers_bunnyhop" href="./superpowers_bunnyhop.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Лапы кенгуру</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 500 ₽</span>
+        </div>
+      </a>
+      <a id="product-superpowers_hands" href="./superpowers_hands.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Ловкие руки</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">2 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-superpowers_antitouch" href="./superpowers_antitouch.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Анти смертельное касание</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">—</span>
+        </div>
+      </a>
+      <a id="product-superpowers_wallhack" href="./superpowers_wallhack.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Зрение тепловизора</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">—</span>
+        </div>
+      </a>
+    </div>
+  </body>
+</html>

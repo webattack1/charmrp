@@ -1,0 +1,421 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+    <title>Модельки</title>
+    <link rel="icon" type="image/png" href="../../img/favicon.ico"/>
+    <link rel="stylesheet" href="../../css/global.css?v2"/>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://telegram.org/js/telegram-web-app.js"></script>
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const tg = window.Telegram && window.Telegram.WebApp
+        if (tg && tg.BackButton) {
+          tg.BackButton.onClick(() => {
+            window.location.href = '../../index.html'
+          })
+          tg.BackButton.show()
+        }
+
+        const params = new URLSearchParams(window.location.search)
+        const targetProduct = params.get('product')
+        if (targetProduct) {
+          const el = document.getElementById(`product-${targetProduct}`)
+          if (el) el.scrollIntoView({ behavior: 'smooth', block: 'center' })
+        }
+      })
+    </script>
+  </head>
+  <body class="bg-gray-100 flex flex-col min-h-screen p-4 font-gilroy max-w-md mx-auto">
+    <div class="flex justify-between items-center mb-4">
+      <h1 class="text-3xl italic font-extrabold text-gray-800 text-left">Модельки</h1>
+    </div>
+    <div class="space-y-3">
+      <a id="product-model_1" href="./model_1.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Кот</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">4 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_2" href="./model_2.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Хедкраб</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">4 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_3" href="./model_3.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Kanna</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">4 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_4" href="./model_4.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Penguin</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">4 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_5" href="./model_5.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Toro</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">4 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_6" href="./model_6.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Roshan</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">3 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_7" href="./model_7.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Orangutan</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">2 750 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_8" href="./model_8.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Spooky</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">2 500 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_9" href="./model_9.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Sorasaki</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">3 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_10" href="./model_10.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Pompom</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">3 000 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_11" href="./model_11.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Furry</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_12" href="./model_12.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Pudge</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_13" href="./model_13.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Steve</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_14" href="./model_14.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Sahur</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_15" href="./model_15.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Eren</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_16" href="./model_16.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Spinoraptor</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_17" href="./model_17.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Zomboid</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_18" href="./model_18.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Satoshik</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_19" href="./model_19.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Basil</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_20" href="./model_20.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Goofy</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_21" href="./model_21.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Mufler</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_22" href="./model_22.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Eshadow</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_23" href="./model_23.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Shadow</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_24" href="./model_24.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Soniks</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_25" href="./model_25.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Killua</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_26" href="./model_26.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Alva</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_27" href="./model_27.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Lisa</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_28" href="./model_28.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Sukuna</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_29" href="./model_29.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Yamada</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_30" href="./model_30.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Poyo</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_31" href="./model_31.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Luka</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_32" href="./model_32.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Yuudachi</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_33" href="./model_33.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Hantengu</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_34" href="./model_34.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Kosmos</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_35" href="./model_35.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Ganuy</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_36" href="./model_36.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Lucia</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_37" href="./model_37.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Jeff</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_38" href="./model_38.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Chibi</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_39" href="./model_39.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Asuna</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_40" href="./model_40.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Cofi</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_41" href="./model_41.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Karasik</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_42" href="./model_42.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Honkai</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_43" href="./model_43.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Akio</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_44" href="./model_44.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Rudeus</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_45" href="./model_45.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Vader</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_46" href="./model_46.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Zombie</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_47" href="./model_47.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Enrique</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_48" href="./model_48.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Simpson</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_49" href="./model_49.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Jackal</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_50" href="./model_50.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Peritya</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_51" href="./model_51.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Albanec</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_52" href="./model_52.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Osobiest</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_53" href="./model_53.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Azuki</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_54" href="./model_54.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Starshena</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_55" href="./model_55.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Darcinda</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_56" href="./model_56.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Miracle</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_57" href="./model_57.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Silver</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_58" href="./model_58.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Hani</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_59" href="./model_59.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">MisterX</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_60" href="./model_60.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Power</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_61" href="./model_61.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Chainsaw</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_62" href="./model_62.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Сиреноголовый</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_63" href="./model_63.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Мегумин</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+      <a id="product-model_64" href="./model_64.html" class="bg-gradient-to-r from-sky-500 to-indigo-500 hover:from-sky-600 hover:to-indigo-600 block rounded-2xl p-4 shadow-sm transition-transform active:scale-95">
+        <div class="flex justify-between items-center gap-3">
+          <span class="text-white text-lg font-bold drop-shadow-lg">Аня Форжер</span>
+          <span class="shrink-0 bg-black/25 text-white text-sm font-extrabold px-3 py-1 rounded-xl">1 250 ₽</span>
+        </div>
+      </a>
+    </div>
+  </body>
+</html>
